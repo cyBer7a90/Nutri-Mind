@@ -3,10 +3,11 @@ import Link from "next/link";
 
 const navItems = [
   { name: "Home", icon: "⌂", href: "/" },
-  { name: "Chat", icon: "☏", href: "/chat" },
+  { name: "Chat", icon: "☏", href: "#" },
+  { name: "Intake", icon: "+", href: "/intake" },
   { name: "Dashboard", icon: "▦", href: "/dashboard" },
   { name: "Settings", icon: "⚙", href: "/settings" },
-  { name: "Profile", icon: "●", href: "/profile" },
+  { name: "Profile", icon: "👤", href: "#profile" },
 ];
 
 export default function Navbar() {
